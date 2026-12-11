@@ -5,6 +5,8 @@ title: Fan control
 
 Connect a PWM fan so its LEDs can be switched off and its speed is throttled automatically. It's optional, but handy when the Pi sits in your bedroom.
 
+Want to keep the LEDs on? Use the [simple PWM fan control without a transistor circuit](./fan-control-pwm.md).
+
 ## Parts
 
 - BC557B transistor

@@ -19,4 +19,6 @@ Install Raspberry Pi OS Lite with SSH enabled. Continue once you can reach the P
 
 - [Build guide](./build-guide.md): assemble the case
 - [Fan control](./fan-control.md): switch the fan LEDs off at night and let the Pi throttle the fan
+- [Simple PWM fan control](./fan-control-pwm.md): automatic speed control with LEDs always on
+- [Project ideas](./project-ideas.md): backups, Pi-hole and RaspberryMatic / OpenCCU
 - [Resources](./resources.md): source files and datasheets

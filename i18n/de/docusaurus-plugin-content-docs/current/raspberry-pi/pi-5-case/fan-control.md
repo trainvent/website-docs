@@ -5,6 +5,8 @@ title: Lüftersteuerung
 
 Schließe einen PWM-Lüfter so an, dass sich seine LEDs ausschalten lassen und seine Drehzahl automatisch geregelt wird. Das ist optional, aber praktisch, wenn der Pi im Schlafzimmer steht.
 
+Du möchtest die LEDs dauerhaft eingeschaltet lassen? Nutze die [einfache PWM-Lüftersteuerung ohne Transistorschaltung](./fan-control-pwm.md).
+
 ## Bauteile
 
 - BC557B-Transistor
