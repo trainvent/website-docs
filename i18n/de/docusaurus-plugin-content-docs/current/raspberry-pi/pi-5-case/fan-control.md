@@ -3,7 +3,7 @@ sidebar_position: 3
 title: Lüftersteuerung
 ---
 
-Schließe einen PWM-Lüfter so an, dass sich seine LEDs ausschalten lassen und seine Drehzahl automatisch geregelt wird. Das ist optional, aber praktisch, wenn der Pi im Schlafzimmer steht.
+Diese Schaltung schaltet den Lüfter abhängig von der CPU-Temperatur ein und aus und ermöglicht eine Nachtabschaltung der LEDs. Das verwendete `gpio-fan`-Overlay regelt keine Drehzahl.
 
 Du möchtest die LEDs dauerhaft eingeschaltet lassen? Nutze die [einfache PWM-Lüftersteuerung ohne Transistorschaltung](./fan-control-pwm.md).
 
@@ -44,3 +44,5 @@ Diese Einträge hinzufügen, um die Lüfter-LEDs um 6:00 Uhr ein- und um 22:00 U
 ```
 
 Jetzt kannst du ruhig schlafen, auch wenn ein Raspberry Pi in deinem Schlafzimmer läuft.
+
+Referenz: [Raspberry-Pi-Overlay `gpio-fan`](https://github.com/raspberrypi/firmware/blob/master/boot/overlays/README#L1553).

@@ -18,7 +18,7 @@ Installiere Raspberry Pi OS Lite mit aktiviertem SSH. Fahre fort, sobald du dich
 ## Anleitungen
 
 - [Bauanleitung](./build-guide.md): Gehäuse zusammenbauen
-- [Lüftersteuerung](./fan-control.md): Lüfter-LEDs nachts ausschalten und den Lüfter automatisch drosseln
+- [Lüftersteuerung](./fan-control.md): Lüfter temperaturabhängig ein-/ausschalten und LEDs nachts ausschalten
 - [Einfache PWM-Lüftersteuerung](./fan-control-pwm.md): Drehzahl automatisch regeln, LEDs dauerhaft an
 - [Nutzungsideen](./project-ideas.md): Backups, Pi-hole und RaspberryMatic / OpenCCU
 - [Ressourcen](./resources.md): Projektdateien und Datenblätter
